@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ROOSIVAN DORNELAS — Portfólio (Página Única)</title>
+  <meta name="description" content="Portfólio pessoal (CV online) de ROOSIVAN DORNELAS. Formação em ADS, cursando Ciências de Dados. Contato, formação, idiomas e projetos." />
+  <style>
+    /* ======= ESTILOS GERAIS ======= */
+    :root {
+      --bg: #0f172a;
+      --panel: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --brand: #22d3ee;
+      --accent: #f59e0b;
+      --ok: #34d399;
+      --danger: #fb7185;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+      --maxw: 1100px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: radial-gradient(1000px 500px at 10% -10%, #0b1025 0%, var(--bg) 60%),
+                  radial-gradient(800px 400px at 120% 10%, #0b1a2a 0%, var(--bg) 60%),
+                  var(--bg);
+      line-height: 1.6;
+    }
+    .topbar { position: sticky; top: 0; z-index: 10; background: rgba(17,24,39,.85); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,.06); }
+    .nav { max-width: var(--maxw); margin: 0 auto; padding: .6rem 1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { font-weight: 800; letter-spacing: .5px; }
+    .brand span { color: var(--brand); }
+    .menu { display: flex; flex-wrap: wrap; gap: .6rem .8rem; }
+    .menu a { text-decoration: none; color: var(--text); font-weight: 600; padding: .5rem .8rem; border-radius: 999px; border: 1px solid transparent; transition: transform .15s ease, background .2s ease, border-color .2s ease; }
+    .menu a:hover, .menu a:focus { background: rgba(34,211,238,.1); border-color: rgba(34,211,238,.25); transform: translateY(-1px); outline: none; }
+    section { max-width: var(--maxw); margin: 0 auto; padding: 5rem 1rem 4rem; }
+    .hero { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; align-items: center; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015)); border: 1px solid rgba(255,255,255,.06); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.2rem; }
+    .hero h1 { font-size: clamp(1.8rem, 2.8vw, 2.6rem); margin: 0 0 .3rem; }
+    .hero p.lead { color: var(--muted); margin: 0 0 1.2rem; }
+    .badge { display: inline-flex; align-items: center; gap: .4rem; padding: .35rem .6rem; border-radius: 999px; background: rgba(245,158,11,.12); color: #fde68a; font-size: .8rem; font-weight: 700; border: 1px solid rgba(245,158,11,.25); }
+    .grid { display: grid; gap: 1rem; }
+    .two { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .three { grid-template-columns: repeat(3, minmax(0,1fr)); }
+    .kpi { font-weight: 700; font-size: .95rem; color: var(--muted); }
+    .list { display: grid; gap: .6rem; padding-left: 1.1rem; }
+    .list li { margin-left: .4rem; }
+    .project { display: grid; gap: .6rem; padding: 1rem; border-radius: var(--radius); border: 1px solid rgba(255,255,255,.06); background: rgba(255,255,255,.03); transition: transform .15s ease, border-color .2s ease, background .2s ease; text-decoration: none; color: var(--text); }
+    .project:hover { transform: translateY(-2px); border-color: rgba(34,211,238,.35); background: rgba(34,211,238,.06); }
+    .project h3 { margin: .2rem 0; }
+    .project p { color: var(--muted); margin: 0; }
+    form { display: grid; gap: .9rem; }
+    label { font-weight: 700; }
+    input, textarea { width: 100%; padding: .9rem 1rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04); color: var(--text); outline: none; transition: border-color .2s ease, background .2s ease, box-shadow .2s ease; }
+    input:focus, textarea:focus { border-color: rgba(34,211,238,.5); box-shadow: 0 0 0 3px rgba(34,211,238,.2); }
+    textarea { min-height: 160px; resize: vertical; }
+    .btn { justify-self: start; cursor: pointer; font-weight: 800; padding: .8rem 1.1rem; border-radius: 12px; border: 1px solid rgba(255,255,255,.15); background: linear-gradient(180deg, rgba(34,211,238,.25), rgba(34,211,238,.15)); color: var(--text); transition: transform .15s ease, filter .2s ease, background .2s ease; }
+    .btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+    footer { text-align: center; color: var(--muted); padding: 2rem 1rem 4rem; }
+    @media (max-width: 900px) { .hero { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .two { grid-template-columns: 1fr; } .three { grid-template-columns: 1fr; } .nav { flex-wrap: wrap; } }
+  </style>
+</head>
+<body>
+  <header class="topbar"><nav class="nav"><div class="brand"><span>ROOSIVAN</span> DORNELAS</div><div class="menu"><a href="#inicio">Início</a><a href="#sobre">Sobre mim</a><a href="#formacao">Formação</a><a href="#idiomas">Idiomas</a><a href="#portfolio">Portfólio</a><a href="#contato">Contato</a></div></nav></header>
+  <section id="inicio"><div class="hero"><div class="card"><span class="badge">Cursando Ciências de Dados</span><h1>Olá! Sou ROOSIVAN DORNELAS</h1><p class="lead">Formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e atualmente cursando <strong>Ciências de Dados</strong>. Gosto de praticar esportes e aplicar tecnologia para resolver problemas reais.</p></div></div></section>
+  <section id="sobre"><div class="card"><h2>Sobre mim</h2><p>Sou profissional com formação em <strong>Análise e Desenvolvimento de Sistemas</strong> e atualmente estudante de <strong>Ciências de Dados</strong>. Tenho interesse em transformar dados em decisões e criar experiências digitais simples e eficientes. Fora da tecnologia, gosto de <strong>praticar esportes</strong>.</p></div></section>
+  <section id="formacao"><div class="card"><h2>Formação Educacional</h2><ul class="list"><li><strong>Análise e Desenvolvimento de Sistemas</strong> — Concluído</li><li><strong>Ciências de Dados</strong> — Em andamento</li></ul></div></section>
+  <section id="idiomas"><div class="card"><h2>Idiomas</h2><ul class="list"><li>Português — Nativo</li><li>Inglês — Intermediário</li><li>Espanhol — Básico</li></ul></div></section>
+  <section id="portfolio"><h2>Portfólio / Projetos</h2><div class="grid three"><a class="project" href="#"><h3>Landing Page HTML+CSS</h3><p>Layout responsivo, sem JS, com foco em acessibilidade.</p></a><a class="project" href="#"><h3>Dashboard Estático</h3><p>Estrutura semântica para gráficos incorporados (imagens).</p></a><a class="project" href="#"><h3>Currículo Online</h3><p>Página única com navegação por âncoras internas.</p></a></div></section>
+  <section id="contato"><div class="card"><h2>Contato</h2><form><label for="nome">Nome</label><input id="nome" type="text" placeholder="ROOSIVAN DORNELAS" required /><label for="email">E-mail</label><input id="email" type="email" placeholder="roosivand@gmail.com" required /><label for="mensagem">Mensagem</label><textarea id="mensagem" placeholder="Escreva sua mensagem"></textarea><button class="btn" type="submit">Enviar</button></form></div></section>
+  <footer>© 2025 — ROOSIVAN DORNELAS. Página única HTML + CSS.</footer>
+</body>
+</html>
